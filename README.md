@@ -48,7 +48,7 @@ The normal stress in the Z-direction, total deformation, and X-direction deforma
 
 **Mesh Generation**
 
-![Baseline Mesh](baseline_mesh.png)
+
 
 *Figure 2. Finite element mesh of the baseline torque wrench.*
 
