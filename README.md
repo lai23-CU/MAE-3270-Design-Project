@@ -48,7 +48,7 @@ The normal stress in the Z-direction, total deformation, and X-direction deforma
 
 **Mesh Generation**
 
-![Baseline Mesh](images/baseline_mesh.png)
+![Baseline Mesh](baseline_mesh.png)
 
 *Figure 2. Finite element mesh of the baseline torque wrench.*
 
@@ -69,7 +69,7 @@ However, the maximum normal stress did not converge consistently. This may be at
 
 **Normal Stress**
 
-![Baseline Normal Stress](images/baseline stress.png)
+![Baseline Normal Stress](baseline%20stress.png)
 
 *Figure 3. Z-direction normal stress distribution for the finest mesh.*
 
@@ -77,7 +77,7 @@ The maximum tensile normal stress was 76.172 ksi, while the maximum compressive 
 
 **Total Deformation**
 
-![Baseline Total Deformation](images/baseline total deformation.png)
+![Baseline Total Deformation](baseline%20total%20deformation.png)
 
 *Figure 4. Total deformation distribution for the finest mesh.*
 
@@ -85,7 +85,7 @@ The maximum total deformation was 0.44810 in and occurred at the free end of the
 
 **Directional Deformation**
 
-![Baseline Directional Deformation](images/baseline directional deformation.png)
+![Baseline Directional Deformation](baseline%20directional%20deformation.png)
 
 *Figure 5. X-direction deformation distribution for the finest mesh.*
 
@@ -105,8 +105,8 @@ Both the analytical and FEM displacement results indicate that the baseline desi
 
 **Supplementary Files**
 
-- [Complete ANSYS Mesh Refinement Results](files/ansys.pdf)
-- [Baseline ANSYS Workbench Archive](files/MAE3270FINALHW.wbpz)
+- [Complete ANSYS Mesh Refinement Results](ansys.pdf)
+- [Baseline ANSYS Workbench Archive](MAE3270FINALHW.wbpz)
 
 ### 5.1.2 Questions
 
