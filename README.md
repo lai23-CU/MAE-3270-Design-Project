@@ -2,7 +2,8 @@
 
 The baseline torque wrench design was evaluated using analytical calculations and finite element analysis (FEA) to determine whether it satisfies the specified deflection, static strength, fracture, and fatigue requirements.
 
-![Baseline CAD Design](baseline cad.pdf)
+![Baseline CAD Design](baselinecad.png)
+![Baseline CAD Design](zoomedbaselinecad.png)
 
 *Figure 1. Original CAD model of the baseline torque wrench.*
 
