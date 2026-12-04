@@ -69,7 +69,7 @@ However, the maximum normal stress did not converge consistently. This may be at
 
 **Normal Stress**
 
-![Baseline Normal Stress](images/baseline_stress.png)
+![Baseline Normal Stress](images/baseline stress.png)
 
 *Figure 3. Z-direction normal stress distribution for the finest mesh.*
 
@@ -77,7 +77,7 @@ The maximum tensile normal stress was 76.172 ksi, while the maximum compressive 
 
 **Total Deformation**
 
-![Baseline Total Deformation](images/baseline_total_deformation.png)
+![Baseline Total Deformation](images/baseline total deformation.png)
 
 *Figure 4. Total deformation distribution for the finest mesh.*
 
@@ -85,7 +85,7 @@ The maximum total deformation was 0.44810 in and occurred at the free end of the
 
 **Directional Deformation**
 
-![Baseline Directional Deformation](images/baseline_directional_deformation.png)
+![Baseline Directional Deformation](images/baseline directional deformation.png)
 
 *Figure 5. X-direction deformation distribution for the finest mesh.*
 
