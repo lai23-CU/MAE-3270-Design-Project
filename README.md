@@ -131,3 +131,123 @@ The displacement results also became increasingly consistent with mesh refinemen
 The baseline torque wrench satisfies the analytical static strength and fatigue requirements but fails to satisfy the minimum deflection and crack growth safety factor requirements. The FEM analysis also confirms that the deflection is below the required minimum.
 
 Therefore, modifications to the baseline geometry and/or material are necessary to increase flexibility and improve resistance to crack growth while maintaining sufficient static strength and fatigue resistance.
+
+
+## 5.2 Your Design
+
+The baseline design was modified to improve torque wrench sensitivity and crack-growth resistance while maintaining sufficient static strength and fatigue resistance. MATLAB was used to iterate the handle dimensions, and Granta EduPack Level 3 was used to evaluate alternative materials.
+
+### 5.2.1 Results
+
+#### CAD Model
+
+*To be completed following CAD modeling.*
+
+**Redesigned Geometry**
+
+| Parameter | Baseline Design | Redesigned Wrench |
+| --- | ---: | ---: |
+| Length, L (in) | 16.00 | 16.00 |
+| Width, h (in) | 0.45 | 0.20 |
+| Thickness, b (in) | 0.50 | 2.25 |
+| Rated torque (in-lbf) | 600 | 600 |
+| Assumed crack depth (in) | 0.04 | 0.04 |
+
+The wrench handle width was reduced to increase flexibility, while the thickness was increased to maintain sufficient resistance to bending stress. This combination allows the wrench to achieve the required deflection while improving its mechanical safety factors.
+
+#### Material Selection
+
+AISI 4340 low-alloy steel, oil-quenched and tempered at 540°C, was selected as an alternative to M42 steel. Material properties were obtained from Granta EduPack 2026 R1, Level 3.
+
+The selected material offers improved fracture toughness, lower material cost, and acceptable resistance to fresh water corrosion.
+
+**Mechanical Properties**
+
+| Property | Baseline M42 Steel | AISI 4340 Steel |
+| --- | ---: | ---: |
+| Young's modulus (Msi) | 32.0 | 30.8 |
+| Poisson's ratio | 0.29 | 0.29 |
+| Yield strength (ksi) | N/A | 164 |
+| Ultimate tensile strength (ksi) | 370 | 174 |
+| Fracture toughness (ksi√in) | 15 | 45.95 |
+| Fatigue strength at 10^5 cycles (ksi) | 150 | 93 |
+| Density (lb/in³) | 0.290 | 0.2835 |
+| Material price ($/lb) | 6.00 | 0.7595 |
+
+Representative values were selected from the material property ranges provided by Granta EduPack. The fatigue strength was evaluated at 10^5 cycles under fully reversed loading (R = -1).
+
+The reported fracture toughness ranges from 33.7 to 58.2 ksi√in. We evaluated both the representative and lower-bound values to account for variability in material properties.
+
+#### Analytical Design Iterations
+
+Several handle dimension combinations were evaluated in MATLAB to meet the deflection, static strength, fracture, and fatigue requirements.
+
+| Design | Width (in) | Thickness (in) | Deflection (in) | Fracture Safety Factor | Fatigue Safety Factor |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Baseline (M42 Steel) | 0.45 | 0.50 | 0.421 | 1.06 | 4.22 |
+| Iteration 1 (AISI 4340) | 0.33 | 0.50 | 1.110 | 1.75 | 1.41 |
+| Iteration 2 (AISI 4340) | 0.25 | 1.10 | 1.161 | 2.21 | 1.78 |
+| Final Design (AISI 4340) | 0.20 | 2.25 | 1.108 | 2.89 | 2.33 |
+
+The first iteration met the deflection requirement but not the fracture and fatigue requirements. Subsequent iterations adjusted the cross-sectional dimensions to reduce bending stress while maintaining sufficient flexibility.
+
+The final design satisfies all analytical mechanical requirements, including the fracture safety factor requirement when evaluated using the lower-bound fracture toughness.
+
+**Final Analytical Results**
+
+| Parameter | Analytical Result | Requirement | Status |
+| --- | ---: | ---: | --- |
+| Maximum normal stress | 40.00 ksi | N/A | N/A |
+| Load point deflection | 1.108 in | ≥ 1 in | Pass |
+| Yield safety factor | 4.10 | ≥ 2 | Pass |
+| Crack growth safety factor | 2.89 | ≥ 2 | Pass |
+| Lower-bound crack growth safety factor | 2.12 | ≥ 2 | Pass |
+| Fatigue safety factor | 2.33 | ≥ 1.5 | Pass |
+
+Since AISI 4340 steel is ductile, the yield strength was used to evaluate the static strength safety factor.
+
+#### FEM Loading and Boundary Conditions
+
+*To be completed following ANSYS analysis.*
+
+#### FEM Normal Stress
+
+*To be completed following ANSYS analysis.*
+
+#### FEM Deformation
+
+*To be completed following ANSYS analysis.*
+
+#### Comparison of Analytical and FEM Results
+
+| Parameter | Analytical Result | FEM Result |
+| --- | ---: | ---: |
+| Maximum normal stress (ksi) | 40.00 | TBD |
+| Load point deflection (in) | 1.108 | TBD |
+| Torque wrench sensitivity (in/(in-lbf)) | 0.001847 | TBD |
+
+#### Environmental and Economic Considerations
+
+| Parameter | Baseline Design | Redesigned Wrench |
+| --- | ---: | ---: |
+| Estimated handle weight (lb) | 1.04 | 2.04 |
+| Estimated material cost ($) | 6.26 | 1.55 |
+| Recyclable | Yes | Yes |
+| Fresh water corrosion resistance | Acceptable | Acceptable |
+| Machinability | Average | Machining speed: 42 sfm |
+
+Although the redesigned wrench has a higher estimated handle weight, the lower cost of AISI 4340 steel substantially reduces material cost. The material is recyclable and provides acceptable resistance to fresh water corrosion.
+
+The increased weight and thickness reflect design trade-offs to improve flexibility and mechanical reliability. Further design refinement could focus on reducing weight and improving ergonomics.
+
+#### Torque Wrench Sensitivity
+
+| Parameter | Baseline Design | Redesigned Wrench |
+| --- | ---: | ---: |
+| Analytical sensitivity (in/(in-lbf)) | 0.000702 | 0.001847 |
+
+The redesigned wrench achieves approximately 2.63 times the analytical sensitivity of the baseline design, improving the displacement response at the rated torque.
+
+### 5.2.2 Reflection
+
+*To be completed following final design evaluation.*
