@@ -69,6 +69,7 @@ A mesh refinement study was conducted to evaluate the sensitivity of the FEM res
 The maximum total deformation increased slightly with each mesh refinement, with a difference of approximately 0.46% between the final two mesh configurations. This indicates that the displacement results are approaching convergence.
 
 However, the maximum normal stress did not converge consistently. This may be attributed to localized stress concentrations or stress singularities near the fixed support and sharp geometric transitions.
+
 **Normal Stress**
 
 ![Baseline Normal Stress](baseline%20stress.png)
