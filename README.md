@@ -217,7 +217,9 @@ The handle length was increased from 16 in to 24 in, and the cross-section was m
 
 ![Final Redesigned CAD Model](redesigned_cad.png)
 
-![Final Handle Dimensions](redesigned_dimensions.png)
+![Final Redesigned Dimensions](redesigned%20dimensions.png)
+
+*Figure 6(b). Key dimensions of the final redesigned torque wrench.*
 
 The original 3/8-inch square drive geometry was retained in the final redesign.
 
