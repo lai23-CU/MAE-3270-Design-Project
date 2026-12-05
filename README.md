@@ -1,3 +1,6 @@
+# MAE 3270 Final Design Project: Torque Wrench
+
+This project was completed independently.
 ## 5.1 The Baseline Design
 
 The baseline torque wrench design was evaluated using analytical calculations and finite element analysis (FEA) to determine whether it satisfies the specified deflection, static strength, fracture, and fatigue requirements.
