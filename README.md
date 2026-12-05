@@ -217,13 +217,13 @@ The handle length was increased from 16 in to 24 in, and the cross-section was m
 
 ![Final Redesigned CAD Model](redesigned_cad.png)
 
+*Figure 6(a). CAD model of the final redesigned torque wrench.*
+
 ![Final Redesigned Dimensions](redesigned%20dimensions.png)
 
 *Figure 6(b). Key dimensions of the final redesigned torque wrench.*
 
 The original 3/8-inch square drive geometry was retained in the final redesign.
-
-*Figure 6. CAD model of the final redesigned torque wrench.*
 
 | Parameter | Baseline Design | Preliminary Redesign | Final Redesign |
 | --- | ---: | ---: | ---: |
@@ -388,7 +388,7 @@ The final redesigned torque wrench satisfies all four mechanical requirements ba
 
 The design process demonstrates how material selection, cross-sectional geometry, and handle length can be modified to improve mechanical performance, sensitivity, cost, and practicality.
 
-Localized stress concentrations near the square drive remain a limitation of the current design. Further geometric refinement and experimental validation would be necessary before manufacturing.
+Localized stress concentrations near the square drive remain a limitation of the current design. Although all analytical mechanical requirements are satisfied, the FEM yield safety factor of 1.17 falls below the required value of 2. Further geometric refinement, mesh convergence analysis, and experimental validation would be necessary before manufacturing.
 
 ### 5.2.2 Reflection
 
