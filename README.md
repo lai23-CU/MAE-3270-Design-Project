@@ -278,6 +278,8 @@ The largest normal stresses occurred near the wrench head, where the bending mom
 
 #### FEM Deformation
 
+
+
 **Total Deformation**
 
 ![Redesigned Total Deformation](redesigned_total_deformation.png)
